@@ -8,7 +8,7 @@ From PortfolioProject..CovidDeaths
 order by 1,2
 
 -- Looking at Total Cases vs Total Deaths
--- Shows likelihood of dying from covid in your country
+-- Shows likelihood of dying from covid in your continent
 select location, date, total_cases, total_deaths, (total_deaths/total_cases) * 100 as DeathPercentage
 From PortfolioProject..CovidDeaths
 where Location like '%africa%'
